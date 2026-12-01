@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://b0mafwc58ywar" path="res://GRAPHIC/placeholders/PC _ Computer - Cities XL - Roads - Farm Roads.png" id="1_kl87x"]
 [ext_resource type="Texture2D" uid="uid://5mjx8u843t7r" path="res://GRAPHIC/placeholders/1_tiles_FARMA.png" id="1_uw52t"]
 [ext_resource type="PackedScene" uid="uid://b7mhnwq4bwggi" path="res://ENGINE/pause_menu.tscn" id="3_8fp1v"]
+[ext_resource type="PackedScene" uid="uid://6g8qgyc31md7" path="res://ENGINE/farm_3d.tscn" id="4_0r1t1"]
 [ext_resource type="PackedScene" uid="uid://cw1w7ili1n5tq" path="res://ENGINE/fox_bg.tscn" id="4_us1d1"]
 [ext_resource type="PackedScene" uid="uid://c4ijdex6h0qh" path="res://ENGINE/hen_bg.tscn" id="5_mhjcm"]
 
@@ -66,6 +67,8 @@ texture = SubResource("AtlasTexture_8fp1v")
 visible = false
 
 [node name="Node3D" type="Node3D" parent="." unique_id=371434778]
+
+[node name="Node3D" parent="Node3D" unique_id=1435278369 instance=ExtResource("4_0r1t1")]
 
 [node name="Fox_BG" parent="." unique_id=260304729 instance=ExtResource("4_us1d1")]
 position = Vector2(1664, 1080)

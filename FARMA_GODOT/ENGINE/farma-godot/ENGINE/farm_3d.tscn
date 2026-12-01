@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://6g8qgyc31md7"]
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_87l7y"]
+
+[node name="farm_main_3d" type="Node3D" unique_id=1435278369]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1101015228]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=344081229]
+shape = SubResource("WorldBoundaryShape3D_87l7y")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=2011730477]
+
+[node name="RayCast3D" type="RayCast3D" parent="CSGBox3D" unique_id=749124822]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1294320389]
+transform = Transform3D(0.93401754, 0, 0.3572271, 0, 1, 0, -0.3572271, 0, 0.93401754, 2.1406033, 3.3044925, 5.9666405)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=813261975]
+transform = Transform3D(0.8290634, 0.07000303, 0.55475533, -0.5575338, 0.028005388, 0.8296817, 0.042544104, -0.9971536, 0.062247295, 3.7418728, 4.164369, 0)
