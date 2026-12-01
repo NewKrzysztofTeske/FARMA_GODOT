@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://ejownls2vy4f"]
+
+[ext_resource type="Theme" uid="uid://cxe621b4lbs7c" path="res://GRAPHIC/THEMES/BigLabel.tres" id="1_564yi"]
+
+[node name="settings" type="Node2D" unique_id=937577851]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=41015881]
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.19607843, 0.19607843, 0.42745098, 1)
+
+[node name="SETTINGS" type="Label" parent="." unique_id=158881665]
+offset_left = 824.0
+offset_top = 40.0
+offset_right = 1151.0
+offset_bottom = 140.0
+theme = ExtResource("1_564yi")
+text = "SETTINGS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VideoContainer" type="Container" parent="." unique_id=215751230]
+offset_left = 6.0
+offset_top = 184.0
+offset_right = 46.0
+offset_bottom = 224.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VideoContainer" unique_id=1381582489]
+layout_mode = 2
+
+[node name="Video" type="Label" parent="VideoContainer/HBoxContainer" unique_id=209160948]
+layout_mode = 2
+
+[node name="VBContainer" type="VBoxContainer" parent="VideoContainer/HBoxContainer" unique_id=837600464]
+layout_mode = 2
+theme_override_constants/separation = 26
+
+[node name="CheckButton" type="CheckButton" parent="VideoContainer/HBoxContainer/VBContainer" unique_id=416332339]
+layout_mode = 2
+
+[node name="CheckButton2" type="CheckButton" parent="VideoContainer/HBoxContainer/VBContainer" unique_id=356730445]
+layout_mode = 2
+
+[node name="CheckButton3" type="CheckButton" parent="VideoContainer/HBoxContainer/VBContainer" unique_id=158199376]
+layout_mode = 2
+
+[node name="CheckButton4" type="CheckButton" parent="VideoContainer/HBoxContainer/VBContainer" unique_id=1122397897]
+layout_mode = 2
+
+[node name="CheckButton5" type="CheckButton" parent="VideoContainer/HBoxContainer/VBContainer" unique_id=1733755117]
+layout_mode = 2
+
+[node name="CheckButton6" type="CheckButton" parent="VideoContainer/HBoxContainer/VBContainer" unique_id=403084856]
+layout_mode = 2
+
+[node name="Audio" type="Label" parent="VideoContainer/HBoxContainer" unique_id=2009651413]
+layout_mode = 2
+
+[node name="Container2" type="Container" parent="." unique_id=325448304]
+offset_left = 1376.0
+offset_top = 184.0
+offset_right = 1416.0
+offset_bottom = 224.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Container2" unique_id=311981181]
+layout_mode = 2
+
+[node name="Audio" type="Label" parent="Container2/HBoxContainer" unique_id=2116172956]
+layout_mode = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Container2/HBoxContainer" unique_id=626214051]
+layout_mode = 2
+theme_override_constants/separation = 26
+
+[node name="CheckButton" type="CheckButton" parent="Container2/HBoxContainer/VBoxContainer2" unique_id=178179958]
+layout_mode = 2
+
+[node name="CheckButton2" type="CheckButton" parent="Container2/HBoxContainer/VBoxContainer2" unique_id=5623902]
+layout_mode = 2
+
+[node name="CheckButton3" type="CheckButton" parent="Container2/HBoxContainer/VBoxContainer2" unique_id=1222358018]
+layout_mode = 2
+
+[node name="CheckButton4" type="CheckButton" parent="Container2/HBoxContainer/VBoxContainer2" unique_id=113202584]
+layout_mode = 2
+
+[node name="CheckButton5" type="CheckButton" parent="Container2/HBoxContainer/VBoxContainer2" unique_id=1262499420]
+layout_mode = 2
+
+[node name="CheckButton6" type="CheckButton" parent="Container2/HBoxContainer/VBoxContainer2" unique_id=1801806862]
+layout_mode = 2

@@ -2,30 +2,39 @@
 
 [ext_resource type="Texture2D" uid="uid://b0mafwc58ywar" path="res://GRAPHIC/placeholders/PC _ Computer - Cities XL - Roads - Farm Roads.png" id="1_kl87x"]
 [ext_resource type="Texture2D" uid="uid://5mjx8u843t7r" path="res://GRAPHIC/placeholders/1_tiles_FARMA.png" id="1_uw52t"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_m52wq"]
-atlas = ExtResource("1_uw52t")
-region = Rect2(2176, 804, 433, 283)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_8fp1v"]
-atlas = ExtResource("1_kl87x")
-region = Rect2(0, 184, 512, 512)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_3o5b6"]
-atlas = ExtResource("1_uw52t")
-region = Rect2(2617, 1557, 955, 303)
+[ext_resource type="PackedScene" uid="uid://b7mhnwq4bwggi" path="res://ENGINE/pause_menu.tscn" id="3_8fp1v"]
+[ext_resource type="PackedScene" uid="uid://cw1w7ili1n5tq" path="res://ENGINE/fox_bg.tscn" id="4_us1d1"]
+[ext_resource type="PackedScene" uid="uid://c4ijdex6h0qh" path="res://ENGINE/hen_bg.tscn" id="5_mhjcm"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1lepw"]
 atlas = ExtResource("1_uw52t")
 region = Rect2(2265, 167, 163, 148)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_8fp1v"]
+atlas = ExtResource("1_kl87x")
+region = Rect2(0, 184, 512, 512)
+
+[sub_resource type="Gradient" id="Gradient_mhjcm"]
+interpolation_color_space = 2
+offsets = PackedFloat32Array(0.086065575, 0.68442625)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_0r1t1"]
+gradient = SubResource("Gradient_mhjcm")
+width = 5583
+height = 157
+use_hdr = true
+fill_from = Vector2(0.5, 1)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+metadata/_snap_count = 14
+
 [node name="BoardScane" type="Node2D" unique_id=1632845642]
+metadata/_edit_vertical_guides_ = [1928.0, 8.0]
+metadata/_edit_horizontal_guides_ = [-1.0]
 
 [node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=940801674]
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1514262272]
-
-[node name="ActorAvatarSprite" type="Sprite2D" parent="." unique_id=1253035469]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1274371576]
 position = Vector2(969, 545)
@@ -36,28 +45,15 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="TextureButton" type="TextureButton" parent="Control" unique_id=1343849326]
-layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -40.0
-offset_right = -40.0
-grow_horizontal = 0
-metadata/_edit_use_anchors_ = true
-
-[node name="TextureRec_setingst" type="TextureRect" parent="Control" unique_id=858217946]
-layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = 1647.0
-offset_top = 151.0
-offset_right = 2080.0
-offset_bottom = 434.0
-grow_horizontal = 0
-scale = Vector2(0.48816139, 0.48816139)
-texture = SubResource("AtlasTexture_m52wq")
+[node name="TextureProgressBar" type="TextureProgressBar" parent="Control" unique_id=1765068452]
+layout_mode = 0
+offset_left = -57.0
+offset_top = -60.000015
+offset_right = 113.0
+offset_bottom = 109.999985
+fill_mode = 4
+nine_patch_stretch = true
+texture_under = SubResource("AtlasTexture_1lepw")
 
 [node name="BgBoard" type="TextureRect" parent="Control" unique_id=113463387]
 layout_mode = 0
@@ -66,24 +62,23 @@ offset_right = 1925.3334
 offset_bottom = 1080.0
 texture = SubResource("AtlasTexture_8fp1v")
 
-[node name="FOG" type="TextureRect" parent="Control/BgBoard" unique_id=525920753]
-layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -1057.0
-offset_top = -179.0
-offset_right = 1043.0
-offset_bottom = 124.0
-grow_horizontal = 2
-texture = SubResource("AtlasTexture_3o5b6")
+[node name="PauseMenu" parent="." unique_id=1315761111 instance=ExtResource("3_8fp1v")]
+visible = false
 
-[node name="TextureProgressBar" type="TextureProgressBar" parent="Control" unique_id=1765068452]
-layout_mode = 0
-offset_left = -57.0
-offset_top = -60.0
-offset_right = 113.0
-offset_bottom = 110.0
-fill_mode = 4
-nine_patch_stretch = true
-texture_under = SubResource("AtlasTexture_1lepw")
+[node name="Node3D" type="Node3D" parent="." unique_id=371434778]
+
+[node name="Fox_BG" parent="." unique_id=260304729 instance=ExtResource("4_us1d1")]
+position = Vector2(1664, 1080)
+
+[node name="hen_bg" parent="." unique_id=901232232 instance=ExtResource("5_mhjcm")]
+visible = false
+position = Vector2(1664, 1080)
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=340976549]
+position = Vector2(969, 86.9375)
+scale = Vector2(0.34375, 1.1345541)
+color = Color(0.39770266, 0.40847793, 0.35600534, 1)
+energy = 4.0
+blend_mode = 1
+shadow_enabled = true
+texture = SubResource("GradientTexture2D_0r1t1")

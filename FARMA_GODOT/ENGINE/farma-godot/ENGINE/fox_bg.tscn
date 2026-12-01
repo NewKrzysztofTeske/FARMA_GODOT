@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cw1w7ili1n5tq"]
+
+[ext_resource type="Texture2D" uid="uid://c0hotf1wunhsd" path="res://GRAPHIC/logos/Fox_all_pose.png" id="1_n0yck"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdcxa"]
+atlas = ExtResource("1_n0yck")
+region = Rect2(524, 1, 255, 515)
+
+[node name="Fox_BG" type="Node2D" unique_id=260304729]
+
+[node name="Fox_Sprite2D" type="Sprite2D" parent="." unique_id=798068207]
+position = Vector2(0, -257)
+texture = SubResource("AtlasTexture_cdcxa")
+
+[node name="Fox_RayCast2D" type="RayCast2D" parent="Fox_Sprite2D" unique_id=1568302405]
