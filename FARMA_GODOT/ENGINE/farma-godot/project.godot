@@ -16,12 +16,24 @@ run/main_scene="uid://buxj2m5vysav2"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
+[audio]
+
+buses/default_bus_layout="uid://dmlmgh7dsjw44"
+
+[autoload]
+
+Chirp="*uid://bsu6bdyr7ghio"
+
 [display]
 
 window/size/viewport_width=1920
 window/size/viewport_height=1080
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/chirp/plugin.cfg")
 
 [physics]
 

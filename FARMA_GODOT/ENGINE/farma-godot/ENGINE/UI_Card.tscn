@@ -3,8 +3,6 @@
 [ext_resource type="FontFile" uid="uid://clf7kj7o60ygb" path="res://FONTS/brizel/Brizel.ttf" id="2_ckoa4"]
 [ext_resource type="Texture2D" uid="uid://cv65vykstsmc4" path="res://GRAPHIC/logos/Hen_head.png" id="3_0hyor"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_noh87"]
-
 [sub_resource type="Theme" id="Theme_noh87"]
 default_font = ExtResource("2_ckoa4")
 default_font_size = 64
@@ -19,171 +17,15 @@ loop_mode = 1
 
 [sub_resource type="Animation" id="Animation_t4fqj"]
 length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("CollisionPolygon2D:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(884.45074, 515.1636)]
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("CollisionPolygon2D:scale:x")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(20.713541, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("CollisionPolygon2D:scale:y")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(24.768248, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-tracks/3/type = "bezier"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath("CollisionPolygon2D:position:x")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(882.994, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-tracks/4/type = "bezier"
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/path = NodePath("CollisionPolygon2D:position:y")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(514.5535, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-tracks/5/type = "bezier"
-tracks/5/imported = false
-tracks/5/enabled = true
-tracks/5/path = NodePath("CollisionPolygon2D:rotation")
-tracks/5/interp = 1
-tracks/5/loop_wrap = true
-tracks/5/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
 
 [sub_resource type="Animation" id="Animation_noh87"]
 resource_name = "card_schape_move"
 length = 10.025
 loop_mode = 1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("CollisionPolygon2D:position")
-tracks/0/interp = 2
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0.38869548, 1.1500002, 2.300497, 3.5791292, 4.6149063, 5.6683235, 6.6536446, 7.698012, 8.873293, 9.64335),
-"transitions": PackedFloat32Array(1, 1.6817931, 1, 1, 1, 1, 1, 1, 1.6817931, 1),
-"update": 0,
-"values": [Vector2(884.45074, 515.1636), Vector2(896, 520), Vector2(887.99994, 536.00006), Vector2(886.1132, 524.9235), Vector2(884.45074, 515.1636), Vector2(887.99994, 536.00006), Vector2(884.5443, 515.7129), Vector2(892.12494, 527.75006), Vector2(896, 520), Vector2(884.45074, 515.1636)]
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("CollisionPolygon2D:scale:x")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
-"points": PackedFloat32Array(25.849, 0, 0, 0.44701394, 0, 25.849, -0.25604543, 0, 0.8977239, 0.066082, 24.68771, 0, 0, 1.4000001, 0.23378563, 25.915083, -0.8360276, -0.029222488, 0.19096851, 0, 25.849, 0, 0, 0.44701394, 0),
-"times": PackedFloat32Array(1.314161, 2.8689427, 4.9656363, 7.485411, 8.680865)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("CollisionPolygon2D:scale:y")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
-"points": PackedFloat32Array(31.279, 0, 0, 0.44701394, -0.58, 26.021, -0.25604543, 0.3322186, 0.19096851, -0.24778138, 28.603617, 0, 0, 0.25147265, -0.5051254, 26.021, -0.25604543, 0.3322186, 0.19096851, -0.24778138, 31.279, 0, 0, 0.44701394, -0.58),
-"times": PackedFloat32Array(1.314161, 2.8689427, 4.949436, 6.62499, 8.680865)
-}
 
 [sub_resource type="Animation" id="Animation_leqmq"]
 resource_name = "card_shape_IN"
 length = 1.1105585
-tracks/0/type = "bezier"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("CollisionPolygon2D:position:x")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(882.994, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0.38869545)
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("CollisionPolygon2D:position:y")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(514.5535, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0.38869545)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("CollisionPolygon2D:rotation")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0.38869545)
-}
-tracks/3/type = "bezier"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath("CollisionPolygon2D:scale:x")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(11.209, 0, 0, 0.10797097, 2.4400003, 25.849, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.38869545)
-}
-tracks/4/type = "bezier"
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/path = NodePath("CollisionPolygon2D:scale:y")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(13.564, 0, 0, 0.10797097, 2.9525003, 31.279, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.38869545)
-}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_2d6dp"]
 _data = {
@@ -193,27 +35,28 @@ _data = {
 &"card_shape_IN": SubResource("Animation_leqmq")
 }
 
-[node name="Node2D" type="Node2D" unique_id=158780530]
+[node name="UI_card" type="Node2D" unique_id=158780530]
+metadata/_edit_vertical_guides_ = [0.0, 1922.0, 951.0]
+metadata/_edit_horizontal_guides_ = [0.0, 1082.0]
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1085912898]
 
-[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=1568185711]
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1066916922]
+position = Vector2(951, 504)
+antialiased = true
+polygon = PackedVector2Array(0, -512, 0, -512, 96, -255.99998, 448, -288, 256, -63.999985, 607.9999, 64, 288, 128, 416, 351.99997, 96, 288, 0, 544, -96, 287.99997, -448, 351.99997, -256, 96, -607.99994, 32.000015, -607.99994, 32.000015, -256, -63.999985, -447.99994, -288, -96, -255.99998, 0, -512, 0, 64.000015)
+uv = PackedVector2Array(160, -415.99997, 160, -704, 288, -351.99997, 608, -479.99997, 352.00012, -224, 832, -192, 352.00012, -128, 607.9999, 64, 288, -32, 159.99988, 319.99997, 31.999878, -32.00003, -288, 64, -32, -128, -480, -224, -480, -224, -32.00006, -256, -224, -480, 64, -352, 160, -704, 160, -64)
+internal_vertex_count = 1
+
+[node name="RayCast2D" type="RayCast2D" parent="Polygon2D" unique_id=1940512328]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1568185711]
 
 [node name="Panel" type="Panel" parent="." unique_id=1849917019]
 offset_right = 1922.0
 offset_bottom = 1082.0
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1263268950]
-material = SubResource("ShaderMaterial_noh87")
-use_parent_material = true
-position = Vector2(882.994, 514.5535)
-scale = Vector2(20.713541, 24.768248)
-polygon = PackedVector2Array(9.341568, 13.551437, 19.16962, 16.618345, 14.429852, 7.975237, 20.84248, 8.532856, 14.395, 2.3990374, 22.933556, 2.3990374, 14.429852, -0.66787446, 22.166828, -3.2817173, 19.475727, -5.3000374, 14.499554, -9.032175, 19.413578, -14.015904, 9.515823, -12.587003, 5.542783, -17.047964, 0.977267, -12.517301, -8.39772, -14.294714, -4.598934, -9.032175, -12.57987, -4.431809, -4.041313, -0.5981704, -11.604036, 2.0505247, -4.2504215, 2.4687395, -10.663052, 8.532856, -4.7034874, 8.149492, -8.9901905, 17.733587, 0.80301166, 13.795395, 5.124566, 17.942694)
-disabled = true
-one_way_collision = true
-one_way_collision_margin = 0.0
-
-[node name="LeftPanel" type="Panel" parent="." unique_id=1889287961]
+[node name="CardPanel" type="Panel" parent="." unique_id=1889287961]
 anchors_preset = 9
 anchor_bottom = 1.0
 offset_left = 688.0
@@ -223,9 +66,9 @@ offset_bottom = 915.5
 grow_vertical = 2
 size_flags_horizontal = 4
 
-[node name="Sprite2D" type="Sprite2D" parent="LeftPanel" unique_id=2063172326]
+[node name="Sprite2D" type="Sprite2D" parent="CardPanel" unique_id=2063172326]
 
-[node name="HenLabel" type="Label" parent="LeftPanel/Sprite2D" unique_id=736126980]
+[node name="HenLabel" type="Label" parent="CardPanel/Sprite2D" unique_id=736126980]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -240,7 +83,7 @@ text = "HEN"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="CardNameLineEdit" type="LineEdit" parent="LeftPanel/Sprite2D" unique_id=665604137]
+[node name="CardNameLineEdit" type="LineEdit" parent="CardPanel/Sprite2D" unique_id=665604137]
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
@@ -254,7 +97,7 @@ grow_horizontal = 2
 grow_vertical = 0
 placeholder_text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in "
 
-[node name="HenIcon" type="TextureRect" parent="LeftPanel/Sprite2D" unique_id=2024271287]
+[node name="HenIcon" type="TextureRect" parent="CardPanel/Sprite2D" unique_id=2024271287]
 anchors_preset = -1
 anchor_left = 0.22900002
 anchor_top = 0.14600001
@@ -271,8 +114,3 @@ texture = SubResource("AtlasTexture_leqmq")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=628313745]
 libraries/ = SubResource("AnimationLibrary_2d6dp")
-
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1614815989]
-offset_right = 1920.0
-offset_bottom = 1080.0
-color = Color(0.7647059, 0.43529412, 0.27058825, 0.27058825)

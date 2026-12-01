@@ -28,6 +28,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+metadata/_edit_vertical_guides_ = [119.0, 1276.0, 1852.0, 1739.0, 1560.0]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1671997771]
 
 [node name="BgTextureRect" type="TextureRect" parent="." unique_id=1336585352]
 layout_mode = 1
@@ -63,8 +66,9 @@ metadata/_tab_index = 0
 
 [node name="MarginContainer" type="MarginContainer" parent="SocialsTabContainer/Socials" unique_id=1669530197]
 layout_mode = 0
+offset_left = 12.325
 offset_top = 26.0
-offset_right = 128.0
+offset_right = 140.325
 offset_bottom = 286.0
 scale = Vector2(0.5780045, 0.5780045)
 
@@ -120,6 +124,7 @@ offset_bottom = 389.0
 metadata/_edit_use_anchors_ = true
 
 [node name="MarginContainer" type="MarginContainer" parent="MenuBar" unique_id=1725893459]
+clip_contents = true
 layout_mode = 0
 offset_left = -635.675
 offset_top = -88.635
@@ -205,6 +210,8 @@ anchors_preset = -1
 anchor_top = 0.9712963
 anchor_right = 0.9057292
 anchor_bottom = 1.0
+offset_top = -1.3199463
+offset_bottom = -1.3197021
 grow_horizontal = 2
 grow_vertical = 0
 text = "beta 0.0.1                                     Jest to wersja gry przygotowana na potrzeby zaliczenia"
